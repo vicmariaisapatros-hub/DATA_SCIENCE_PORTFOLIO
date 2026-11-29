@@ -1,1 +1,1 @@
-# WEEK-1-DSML--Python-Foundations
+# WEEK-1:python_foundations
