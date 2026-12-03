@@ -1,0 +1,26 @@
+# Customer Registration Data Cleaning & Exploratory Analysis (Pure Python)
+
+## Project Overview
+This project focuses on cleaning, structuring, and analyzing a raw customer registration CSV dataset (`sample_cleaned_data_20 (1).csv`) using core Python data structures and built-in modules—without relying on external data libraries like Pandas.
+
+## Tools & Concepts Used
+- **Language:** Python 3
+- **Built-in Modules:** `csv` (`csv.DictReader`), `collections` (`Counter`)
+- **Core Concepts:** String cleaning (`.strip()`, `.split()`, `.lower()`, `.upper()`), deduplication with `set()`, conditional filtering (`if/elif/else`), frequency analysis, and nested data structures (lists of tuples and dictionaries of lists).
+
+## Key Questions & Tasks Completed
+1. **Data Cleaning & Extraction:** Standardized whitespace and casing across `First Name`, `Last Name`, and `Email Address`, combined full names, and extracted email domains into structured `(full_name, domain)` pairs.
+2. **Unique Value Identification:** Used `set()` collections to identify **12** unique states and **15** unique email domains across the dataset.
+3. **State Frequency Classification:** Counted customer distribution per state with `Counter` and classified each state into `High` ($\ge 3$), `medium` ($2$), or `low` ($1$) activity tiers.
+4. **Customer Grouping by State:** Built a dictionary mapping each state code to a list of registered customers (`users_state[state] = [...]`) for quick lookup.
+5. **Top Email Domain Ranking:** Ranked email providers using `Counter.most_common()` to identify the most frequent domains used during registration.
+
+## Key Takeaways
+- Using `csv.DictReader` makes code easier to read and maintain by accessing columns by header name rather than numeric index.
+- Combining `set()`, `dict`, and `Counter` allows clean deduplication, grouping, and frequency ranking in pure Python before scaling up to Pandas.
+
+## How to Run
+1. Clone this repository or download the `.ipynb` notebook and CSV dataset.
+2. Ensure `sample_cleaned_data_20 (1).csv` is in the same directory (or update the file path in the notebook).
+3. Open the notebook in Jupyter Notebook or JupyterLab and run all cells from top to bottom.
+4.
