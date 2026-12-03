@@ -1,6 +1,6 @@
-# Countries Data Loop & Analysis (Pure Python)
+#Countries Data Loop & Analysis (Pure Python)
 
-## Project Overview
+##Project Overview
 This project explores a list/dataset of countries using fundamental Python control flow and data structures. The focus is on practicing manual iteration, string formatting, conditional filtering, and pattern matching from first principles—without relying on external data libraries.
 
 ## Tools & Concepts Used
