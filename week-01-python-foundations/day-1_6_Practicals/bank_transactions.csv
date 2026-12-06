@@ -1,0 +1,457 @@
+transaction_id,date,description,amount,type,category
+TX100000,2025-01-01,Rent - Landlord,-9500.00,debit,Rent
+TX100001,2025-01-01,Vodacom Airtime,-221.52,debit,Utilities
+TX100002,2025-01-01,Spotify,-248.44,debit,Entertainment
+TX100003,2025-01-03,Mr Price,-2296.26,debit,Shopping
+TX100004,2025-01-04,Ocean Basket,-97.65,debit,Eating Out
+TX100005,2025-01-05,Edgars,-3138.75,debit,Shopping
+TX100006,2025-01-05,Shoprite,-920.09,debit,Groceries
+TX100007,2025-01-05,Shoprite,-404.58,debit,Groceries
+TX100008,2025-01-06,Engen Fuel,-443.82,debit,Transport
+TX100009,2025-01-06,Shoprite,,debit,Groceries
+TX100010,2025-01-08,Dis-Chem,-1564.56,debit,Health
+TX100011,2025-01-10,Shoprite,-1276.12,debit,Groceries
+TX100012,2025-01-10,Checkers,-162.15,debit,Groceries
+TX100013,2025-01-11,Uber,-529.12,debit,Transport
+TX100014,2025-01-11,Checkers,-1252.86,debit,Groceries
+TX100015,2025-01-11,Uber,-526.10,debit,Transport
+TX100016,2025-01-12,Engen Fuel,-66.50,debit,Transport
+TX100017,2025-01-12,Game,-9001.95,debit,Shopping
+TX100018,2025-01-13,Woolworths Food,-614.28,debit,Groceries
+TX100019,2025-01-15,Johannesburg Water,-627.71,debit,Utilities
+TX100020,2025-01-15,Spar,-187.47,debit,Groceries
+TX100021,2025-01-17,Mugg & Bean,-149.86,debit,Eating Out
+TX100022,2025-01-17,Engen Fuel,-367.68,debit,Transport
+TX100023,2025-01-19,Pick n Pay,-344.71,debit,Groceries
+TX100024,2025-01-20,Game,-2752.18,debit,Shopping
+TX100025,2025-01-20,Vodacom Airtime,-683.62,debit,Utilities
+TX100026,2025-01-22,Bolt,-538.13,debit,Transport
+TX100027,2025-01-22,Checkers,-1563.41,debit,Groceries
+TX100028,2025-01-23,Steers,-404.62,debit,Eating Out
+TX100029,2025-01-24,Uber,-75.79,debit,Transport
+TX100030,2025-01-25,Salary - ACME Analytics,48500.00,credit,Income
+TX100031,2025-01-25,Woolworths Food,-1119.61,debit,Groceries
+TX100032,2025-01-27,Nando's,-73.45,debit,Eating Out
+TX100033,2025-01-27,Shell Fuel,-713.15,debit,Transport
+TX100034,2025-01-29,Edgars,-2052.44,debit,Shopping
+TX100035,2025-01-31,Gautrain,-58.59,debit,Transport
+TX100036,2025-02-01,Rent - Landlord,-9500.00,debit,Rent
+TX100037,2025-02-01,Game,-7698.41,debit,Shopping
+TX100038,2025-02-01,Shoprite,-1238.05,debit,Groceries
+TX100039,2025-02-02,Takealot,-898.12,debit,Shopping
+TX100040,2025-02-02,Nando's,-278.84,debit,Eating Out
+TX100041,2025-02-03,Edgars,-1103.30,debit,Shopping
+TX100042,2025-02-03,Woolworths Food,-1694.47,debit,Groceries
+TX100043,2025-02-06,Takealot,-3139.85,debit,Shopping
+TX100044,2025-02-06,Gautrain,-703.93,debit,Transport
+TX100045,2025-02-06,MTN Data,-585.13,debit,Utilities
+TX100046,2025-02-07,Takealot,-934.48,debit,Shopping
+TX100047,2025-02-09,Shoprite,-1138.98,debit,Groceries
+TX100048,2025-02-12,Spar,-528.93,debit,Groceries
+TX100049,2025-02-12,Spar,-1268.14,debit,Groceries
+TX100050,2025-02-12,Nando's,-469.61,debit,
+TX100051,2025-02-13,Netflix,-231.41,debit,Entertainment
+TX100052,2025-02-16,Engen Fuel,-610.06,debit,Transport
+TX100053,2025-02-16,Game,-1088.19,debit,Shopping
+TX100054,2025-02-18,Spar,-841.54,debit,Groceries
+TX100055,2025-02-18,Takealot,-2134.62,debit,Shopping
+TX100056,2025-02-19,Spar,-330.09,debit,Groceries
+TX100057,2025-02-19,Showmax,-251.03,debit,Entertainment
+TX100058,2025-02-20,KFC,-303.42,debit,Eating Out
+TX100059,2025-02-20,Uber,-406.26,debit,Transport
+TX100060,2025-02-21,Shoprite,-1380.92,debit,Groceries
+TX100061,2025-02-21,Spotify,-84.37,debit,Entertainment
+TX100062,2025-02-22,Netflix,-133.79,debit,Entertainment
+TX100063,2025-02-24,Woolworths Food,-403.46,debit,Groceries
+TX100064,2025-02-25,Salary - ACME Analytics,48500.00,credit,Income
+TX100065,2025-03-01,Rent - Landlord,-9500.00,debit,Rent
+TX100066,2025-03-01,Uber,-473.89,debit,Transport
+TX100067,2025-03-01,Dis-Chem,-1884.40,debit,Health
+TX100068,2025-03-05,Checkers,-766.46,debit,Groceries
+TX100069,2025-03-06,Dis-Chem,-190.16,debit,Health
+TX100070,2025-03-08,Spotify,-91.43,debit,Entertainment
+TX100071,2025-03-08,Ocean Basket,-363.39,debit,Eating Out
+TX100072,2025-03-08,Shell Fuel,-371.18,debit,Transport
+TX100073,2025-03-08,Nando's,-217.21,debit,Eating Out
+TX100074,2025-03-08,Uber,-398.52,debit,Transport
+TX100075,2025-03-10,Uber,-366.34,debit,Transport
+TX100076,2025-03-12,Steers,-560.65,debit,Eating Out
+TX100077,2025-03-12,Mugg & Bean,-534.59,debit,Eating Out
+TX100078,2025-03-12,Mugg & Bean,-230.01,debit,Eating Out
+TX100079,2025-03-13,MTN Data,-1218.80,debit,
+TX100080,2025-03-14,City Power,"-208,93",debit,Utilities
+TX100081,2025-03-15,Mr Price,-2826.99,debit,Shopping
+TX100082,2025-03-16,Mugg & Bean,-116.08,debit,Eating Out
+TX100083,2025-03-16,Nando's,-161.06,debit,Eating Out
+TX100084,2025-03-16,Mugg & Bean,-334.93,debit,Eating Out
+TX100085,2025-03-17,Ocean Basket,-609.43,debit,Eating Out
+TX100086,2025-03-17,Checkers,-294.72,debit,Groceries
+TX100087,2025-03-17,Ocean Basket,-306.98,debit,Eating Out
+TX100088,2025-03-18,Game,-2697.36,debit,Shopping
+TX100089,2025-03-20,Checkers,-393.84,debit,Groceries
+TX100090,2025-03-21,MTN Data,-818.44,debit,Utilities
+TX100091,2025-03-22,Game,-2546.03,debit,Shopping
+TX100092,2025-03-22,Spar,-1553.38,debit,Groceries
+TX100093,2025-03-22,Mugg & Bean,-131.93,debit,Eating Out
+TX100094,2025-03-23,Gautrain,-749.84,debit,Transport
+TX100095,2025-03-25,Salary - ACME Analytics,48500.00,credit,Income
+TX100096,2025-03-25,Engen Fuel,-829.86,debit,Transport
+TX100097,2025-03-27,Medical Aid Premium,-305.61,debit,Health
+TX100098,2025-03-27,Takealot,-2370.01,debit,Shopping
+TX100099,2025-03-29,Shoprite,-385.99,debit,Groceries
+TX100100,2025-03-30,Game,-2338.19,debit,Shopping
+TX100101,2025-04-01,Rent - Landlord,-9500.00,debit,Rent
+TX100102,2025-04-02,Clicks Pharmacy,-201.33,debit,Health
+TX100103,2025-04-02,Netflix,-282.60,debit,Entertainment
+TX100104,2025-04-03,Shoprite,-356.12,debit,Groceries
+TX100105,2025-04-03,Mugg & Bean,-499.66,debit,Eating Out
+TX100106,2025-04-04,Vodacom Airtime,-350.15,debit,Utilities
+TX100107,2025-04-06,KFC,-84.99,debit,Eating Out
+TX100108,2025-04-06,MTN Data,-324.24,debit,Utilities
+TX100109,2025-04-06,Pick n Pay,-452.83,debit,Groceries
+TX100110,2025-04-07,Ocean Basket,-145.63,debit,Eating Out
+TX100111,2025-04-07,Mr Price,-1138.54,debit,Shopping
+TX100112,2025-04-08,Mugg & Bean,-298.38,debit,Eating Out
+TX100113,2025-04-08,Shell Fuel,-142.53,debit,Transport
+TX100114,2025-04-08,Checkers,-652.76,debit,Groceries
+TX100115,2025-04-09,Nando's,-302.97,debit,Eating Out
+TX100116,2025-13-45,Woolworths Food,-840.36,debit,Groceries
+TX100117,2025-04-12,Mugg & Bean,-393.81,debit,Eating Out
+TX100118,2025-04-13,Ster-Kinekor,-191.34,debit,Entertainment
+TX100119,2025-04-13,Gautrain,-578.37,debit,Transport
+TX100120,2025-04-14,KFC,-366.96,debit,Eating Out
+TX100121,2025-04-14,Ster-Kinekor,-134.78,debit,Entertainment
+TX100122,2025-04-14,Shell Fuel,-139.64,debit,Transport
+TX100123,2025-04-16,Woolworths Food,-701.31,debit,Groceries
+TX100124,2025-04-18,Netflix,-265.43,debit,Entertainment
+TX100125,2025-04-19,Mugg & Bean,-130.61,debit,Eating Out
+TX100126,2025-04-20,Johannesburg Water,-1016.73,debit,Utilities
+TX100127,2025-04-20,Bolt,-591.16,debit,Transport
+TX100128,2025-04-20,Checkers,-1016.40,debit,Groceries
+TX100129,2025-04-23,Bolt,-377.61,debit,Transport
+TX100130,2025-04-23,City Power,-663.35,debit,Utilities
+TX100131,2025-04-23,Bolt,-169.58,debit,Transport
+TX100132,2025-04-23,Takealot,-270.91,debit,Shopping
+TX100133,2025-04-23,Checkers,-631.90,debit,Groceries
+TX100134,2025-04-24,Woolworths Food,-552.05,debit,Groceries
+TX100135,2025-04-25,Salary - ACME Analytics,48500.00,credit,Income
+TX100136,2025-04-25,Ster-Kinekor,-73.00,debit,Entertainment
+TX100137,2025-04-25,KFC,-259.69,debit,Eating Out
+TX100138,2025-04-25,Dis-Chem,-1103.05,debit,Health
+TX100139,2025-04-26,Medical Aid Premium,-802.05,debit,Health
+TX100140,2025-04-26,Gautrain,-497.01,debit,Transport
+TX100141,2025-04-26,Uber,-828.91,debit,Transport
+TX100142,2025-04-27,Bolt,-204.78,debit,Transport
+TX100143,2025-04-28,Nando's,"-64,32",debit,Eating Out
+TX100144,2025-04-28,Woolworths Food,-1310.01,debit,Groceries
+TX100145,2025-04-29,Takealot,-8050.81,debit,Shopping
+TX100146,2025-04-29,Vodacom Airtime,-1352.14,debit,Utilities
+TX100147,2025-04-30,MTN Data,-671.56,debit,Utilities
+TX100148,2025-05-01,Rent - Landlord,-9500.00,debit,Rent
+TX100149,2025-05-01,Vodacom Airtime,-1074.73,debit,Utilities
+TX100150,2025-05-01,Pick n Pay,-217.56,debit,Groceries
+TX100151,2025-05-01,Spotify,-177.02,debit,Entertainment
+TX100152,2025-05-01,Shell Fuel,-881.01,debit,Transport
+TX100153,2025-05-02,KFC,-533.22,debit,Eating Out
+TX100154,2025-05-02,Spotify,-67.91,debit,Entertainment
+TX100155,2025-05-03,Shoprite,-1264.25,debit,Groceries
+TX100156,2025-05-04,Shoprite,-1176.13,debit,Groceries
+TX100157,2025-05-04,Medical Aid Premium,-89.54,debit,Health
+TX100158,2025-05-04,Vodacom Airtime,-137.52,debit,Utilities
+TX100159,2025-05-04,Engen Fuel,-810.25,debit,Transport
+TX100160,2025-05-06,Medical Aid Premium,-713.76,debit,Health
+TX100161,2025-05-07,Spar,-1612.82,debit,Groceries
+TX100162,2025-05-09,Netflix,-299.70,debit,Entertainment
+TX100163,2025-05-11,Ocean Basket,-648.57,debit,Eating Out
+TX100164,2025-05-12,Edgars,-1799.58,debit,Shopping
+TX100165,2025-05-14,Pick n Pay,-179.15,debit,Groceries
+TX100166,2025-05-15,Gautrain,-864.92,debit,Transport
+TX100167,2025-05-16,Edgars,-914.63,debit,Shopping
+TX100168,2025-05-16,Mr Price,-1909.85,debit,Shopping
+TX100169,2025-05-17,Pick n Pay,-548.26,debit,Groceries
+TX100170,2025-05-17,Pick n Pay,-1592.62,debit,Groceries
+TX100171,2025-05-19,Gautrain,-895.44,debit,Transport
+TX100172,2025-05-19,Ster-Kinekor,-276.52,debit,Entertainment
+TX100173,2025-05-19,Netflix,-103.63,debit,Entertainment
+TX100174,2025-05-21,Woolworths Food,-1733.63,debit,Groceries
+TX100175,2025-05-21,Checkers,-217.78,debit,Groceries
+TX100176,2025-05-21,Pick n Pay,-900.94,debit,Groceries
+TX100177,2025-05-22,Shoprite,-334.14,debit,Groceries
+TX100178,2025-05-24,Bolt,-378.95,debit,Transport
+TX100179,2025-05-25,Salary - ACME Analytics,48500.00,credit,Income
+TX100180,2025-05-25,Checkers,-1573.56,debit,Groceries
+TX100181,2025-05-26,Uber,-410.94,debit,Transport
+TX100182,2025-05-27,Shell Fuel,-248.54,debit,Transport
+TX100183,2025-05-27,Johannesburg Water,-395.96,debit,Utilities
+TX100184,2025-05-28,Spar,-910.27,debit,Groceries
+TX100185,2025-06-01,Rent - Landlord,-9500.00,debit,Rent
+TX100186,2025-06-01,Shoprite,-201.62,debit,Groceries
+TX100187,2025-06-03,Steers,-408.22,debit,Eating Out
+TX100188,2025-06-05,Spotify,-265.17,debit,Entertainment
+TX100189,2025-06-05,Woolworths Food,-1666.01,debit,Groceries
+TX100190,2025-06-06,Showmax,-135.73,debit,Entertainment
+TX100191,2025-06-06,Showmax,-203.78,debit,Entertainment
+TX100192,2025-06-07,Pick n Pay,-199.23,debit,Groceries
+TX100193,2025-06-08,Spar,-1346.55,debit,Groceries
+TX100194,2025-06-09,Edgars,-2127.15,debit,Shopping
+TX100195,2025-06-12,KFC,-645.15,debit,Eating Out
+TX100196,2025-06-14,Takealot,-3095.69,debit,Shopping
+TX100197,2025-06-14,Nando's,-426.86,debit,Eating Out
+TX100198,2025-06-16,Johannesburg Water,-1186.95,debit,Utilities
+TX100199,2025-06-18,Dis-Chem,-617.77,debit,Health
+TX100200,2025-06-19,Vodacom Airtime,-1043.23,debit,Utilities
+TX100201,2025-06-20,Nando's,-67.36,debit,Eating Out
+TX100202,2025-06-20,Steers,-300.70,debit,Eating Out
+TX100203,2025-06-20,Shoprite,-1617.93,debit,Groceries
+TX100204,2025-06-21,Mr Price,-723.13,debit,Shopping
+TX100205,2025-06-23,Engen Fuel,-670.81,debit,Transport
+TX100206,2025-06-23,Shell Fuel,-484.64,debit,Transport
+TX100207,2025-06-24,Shoprite,-1641.56,debit,Groceries
+TX100208,2025-06-24,Spotify,-83.07,debit,Entertainment
+TX100209,2025-06-24,Woolworths Food,-1376.94,debit,Groceries
+TX100210,2025-06-25,Salary - ACME Analytics,48500.00,credit,Income
+TX100211,2025-06-25,Clicks Pharmacy,-916.62,debit,Health
+TX100212,2025-06-25,Gautrain,-563.52,debit,Transport
+TX100213,2025-06-26,Edgars,-1700.62,debit,Shopping
+TX100214,2025-06-28,Pick n Pay,-418.74,debit,Groceries
+TX100215,2025-06-29,Shoprite,-1393.28,debit,Groceries
+TX100216,2025-06-29,Dis-Chem,-669.60,debit,Health
+TX100217,2025-07-01,Rent - Landlord,-9500.00,debit,Rent
+TX100218,2025-07-01,Pick n Pay,-224.54,debit,Groceries
+TX100219,2025-07-02,Bolt,-135.20,debit,Transport
+TX100220,2025-07-02,Pick n Pay,-1411.93,debit,Groceries
+TX100221,2025-07-03,Pick n Pay,-652.37,debit,Groceries
+TX100222,2025-07-03,Woolworths Food,-1545.56,debit,Groceries
+TX100223,2025-07-03,Mugg & Bean,-379.99,debit,Eating Out
+TX100224,2025-07-03,Checkers,-414.51,debit,Groceries
+TX100225,2025-07-03,Dis-Chem,-1318.56,debit,Health
+TX100226,2025-07-05,Ster-Kinekor,-245.14,debit,Entertainment
+TX100227,2025-07-07,Mr Price,-459.34,debit,Shopping
+TX100228,2025-07-08,Bolt,-426.88,debit,Transport
+TX100229,2025-07-10,KFC,-206.56,debit,Eating Out
+TX100230,2025-07-10,Pick n Pay,-1701.03,debit,Groceries
+TX100231,2025-07-10,Clicks Pharmacy,-1728.00,debit,Health
+TX100232,2025-07-11,Mugg & Bean,-316.39,debit,Eating Out
+TX100233,2025-07-14,Nando's,-182.55,debit,Eating Out
+TX100234,2025-07-14,Pick n Pay,-346.27,debit,Groceries
+TX100235,2025-07-14,Game,-1206.78,debit,Shopping
+TX100236,2025-07-15,Steers,-170.47,debit,Eating Out
+TX100237,2025-07-16,Shoprite,-1669.10,debit,Groceries
+TX100238,2025-07-16,Pick n Pay,-714.97,debit,Groceries
+TX100239,2025-07-16,Netflix,-209.07,debit,Entertainment
+TX100240,2025-07-17,Game,-1600.40,debit,Shopping
+TX100241,2025-07-18,Game,-1069.43,debit,Shopping
+TX100242,2025-07-19,Checkers,-1193.27,debit,Groceries
+TX100243,2025-07-20,Johannesburg Water,-698.89,debit,Utilities
+TX100244,2025-07-20,Steers,-338.94,debit,Eating Out
+TX100245,2025-07-21,Vodacom Airtime,-1199.66,debit,Utilities
+TX100246,2025-07-21,Uber,-807.54,debit,Transport
+TX100247,2025-07-22,Engen Fuel,N/A,debit,Transport
+TX100248,2025-07-22,Game,-12742.57,debit,Shopping
+TX100249,2025-07-22,Mugg & Bean,-484.67,debit,Eating Out
+TX100250,2025-07-23,Gautrain,-391.01,debit,Transport
+TX100251,2025-07-23,Shell Fuel,-148.19,debit,Transport
+TX100252,2025-07-24,Checkers,-688.80,debit,Groceries
+TX100253,2025-07-24,Spar,-1433.95,debit,Groceries
+TX100254,2025-07-25,Salary - ACME Analytics,48500.00,credit,Income
+TX100255,2025-07-26,Spar,-378.78,debit,Groceries
+TX100256,2025-07-28,Takealot,-7145.03,debit,Shopping
+TX100257,2025-07-28,Ocean Basket,-210.51,debit,Eating Out
+TX100258,2025-07-29,Mr Price,-1470.91,debit,Shopping
+TX100259,2025-07-31,Engen Fuel,-844.91,debit,Transport
+TX100260,2025-07-31,Medical Aid Premium,-763.10,debit,Health
+TX100261,2025-08-01,Rent - Landlord,-9500.00,debit,Rent
+TX100262,2025-08-01,Gautrain,-250.02,debit,Transport
+TX100263,2025-08-02,Engen Fuel,-432.55,debit,Transport
+TX100264,2025-08-02,KFC,-230.70,debit,Eating Out
+TX100265,2025-08-02,Pick n Pay,-1116.84,debit,Groceries
+TX100266,2025-08-02,Woolworths Food,-1496.49,debit,Groceries
+TX100267,2025-08-02,Dis-Chem,-435.52,debit,Health
+TX100268,2025-08-02,Uber,-725.86,debit,Transport
+TX100269,2025-08-03,Netflix,-86.88,debit,Entertainment
+TX100270,2025-08-04,Pick n Pay,-847.62,debit,Groceries
+TX100271,2025-08-05,Pick n Pay,-1454.72,debit,Groceries
+TX100272,2025-08-05,Clicks Pharmacy,-1486.52,debit,Health
+TX100273,2025-08-05,Woolworths Food,-1523.67,debit,Groceries
+TX100274,2025-08-06,Nando's,-464.84,debit,Eating Out
+TX100275,2025-08-07,Johannesburg Water,-1369.64,debit,Utilities
+TX100276,2025-08-07,Bolt,-405.31,debit,Transport
+TX100277,2025-08-07,Shoprite,-1259.24,debit,Groceries
+TX100278,2025-08-07,Showmax,-259.54,debit,Entertainment
+TX100279,2025-08-08,City Power,-1141.61,debit,Utilities
+TX100280,2025-08-08,Mr Price,-606.41,debit,Shopping
+TX100281,2025-08-09,Pick n Pay,-1030.84,debit,Groceries
+TX100282,2025-08-12,Nando's,-545.65,debit,Eating Out
+TX100283,2025-08-12,Checkers,-392.33,debit,Groceries
+TX100284,2025-08-13,Shell Fuel,-674.51,debit,Transport
+TX100285,2025-08-13,Pick n Pay,-1391.34,debit,Groceries
+TX100286,2025-08-13,Vodacom Airtime,-703.55,debit,Utilities
+TX100287,2025-08-14,Spar,-1389.96,debit,Groceries
+TX100288,2025-08-18,Incredible Connection,-10016.54,debit,Shopping
+TX100289,2025-08-18,Shell Fuel,-792.57,debit,Transport
+TX100290,2025-08-18,Medical Aid Premium,-487.68,debit,Health
+TX100291,2025-08-20,Vodacom Airtime,-835.91,debit,Utilities
+TX100292,2025-08-21,Woolworths Food,-1142.57,debit,Groceries
+TX100293,2025-08-21,Bolt,-263.76,debit,Transport
+TX100294,2025-08-22,Woolworths Food,-1011.17,debit,Groceries
+TX100295,2025-08-22,Engen Fuel,-525.12,debit,Transport
+TX100296,2025-08-22,Shoprite,-151.76,debit,Groceries
+TX100297,2025-08-24,Game,,debit,Shopping
+TX100298,2025-08-24,Mr Price,-321.07,debit,Shopping
+TX100299,2025-08-25,Salary - ACME Analytics,48500.00,credit,Income
+TX100300,2025-08-26,MTN Data,-377.53,debit,Utilities
+TX100301,2025-08-28,Checkers,-1569.47,debit,Groceries
+TX100302,2025-08-29,Pick n Pay,-739.66,debit,Groceries
+TX100303,2025-08-30,Clicks Pharmacy,-2050.89,debit,Health
+TX100304,2025-09-01,Rent - Landlord,-9500.00,debit,Rent
+TX100305,2025-09-03,Clicks Pharmacy,-1679.06,debit,Health
+TX100306,2025-09-04,Shell Fuel,-318.59,debit,Transport
+TX100307,2025-09-04,Game,-2069.79,debit,Shopping
+TX100308,2025-09-06,Game,-1406.88,debit,Shopping
+TX100309,2025-09-06,Gautrain,-542.89,debit,Transport
+TX100310,2025-09-07,Checkers,-1579.14,debit,Groceries
+TX100311,2025-09-08,Shell Fuel,-411.11,debit,Transport
+TX100312,2025-09-09,Engen Fuel,-528.42,debit,Transport
+TX100313,2025-09-09,Bolt,-606.53,debit,Transport
+TX100314,2025-09-09,Gautrain,-337.33,debit,Transport
+TX100315,2025-09-10,Spar,-1343.14,debit,Groceries
+TX100316,2025-09-12,Showmax,-282.53,debit,Entertainment
+TX100317,2025-09-12,Ocean Basket,-454.68,debit,Eating Out
+TX100318,2025-09-13,Checkers,-213.59,debit,Groceries
+TX100319,2025-09-13,City Power,-831.03,debit,Utilities
+TX100320,2025-09-13,City Power,-1207.64,debit,Utilities
+TX100321,2025-09-14,Spar,-1447.97,debit,Groceries
+TX100322,2025-09-15,Pick n Pay,-414.97,debit,Groceries
+TX100323,2025-09-15,Netflix,-178.68,debit,Entertainment
+TX100324,2025-09-16,Mugg & Bean,-578.11,debit,Eating Out
+TX100325,2025-09-16,Bolt,-126.95,debit,Transport
+TX100326,2025-09-16,Shell Fuel,-525.38,debit,Transport
+TX100327,2025-09-17,Uber,-399.15,debit,Transport
+TX100328,2025-09-17,Netflix,-260.89,debit,Entertainment
+TX100329,2025-09-20,Mugg & Bean,-333.57,debit,Eating Out
+TX100330,2025-09-22,Steers,-83.66,debit,Eating Out
+TX100331,2025-09-23,Woolworths Food,-380.38,debit,Groceries
+TX100332,2025-09-24,Takealot,-1488.88,debit,Shopping
+TX100333,2025-09-25,Salary - ACME Analytics,48500.00,credit,Income
+TX100334,2025-09-25,Ocean Basket,-574.13,debit,Eating Out
+TX100335,2025-09-25,Engen Fuel,-410.73,debit,Transport
+TX100336,2025-09-27,Vodacom Airtime,-491.60,debit,Utilities
+TX100337,2025-13-45,Spar,-1694.19,debit,Groceries
+TX100338,2025-09-27,Clicks Pharmacy,-329.11,debit,Health
+TX100339,2025-09-28,Nando's,-600.29,debit,Eating Out
+TX100340,2025-09-29,Uber,-94.28,debit,Transport
+TX100341,2025-10-01,Rent - Landlord,-9500.00,debit,Rent
+TX100342,2025-10-03,Medical Aid Premium,-1580.63,debit,Health
+TX100343,2025-10-04,Showmax,-190.51,debit,Entertainment
+TX100344,2025-10-04,Edgars,-3404.70,debit,Shopping
+TX100345,2025-10-04,Johannesburg Water,-727.30,debit,Utilities
+TX100346,2025-10-04,Gautrain,-350.98,debit,Transport
+TX100347,2025-10-05,Shoprite,-1436.79,debit,Groceries
+TX100348,2025-10-06,Woolworths Food,-489.60,debit,Groceries
+TX100349,2025-10-06,Mr Price,-859.22,debit,Shopping
+TX100350,2025-10-07,Woolworths Food,-403.44,debit,Groceries
+TX100351,2025-10-07,Checkers,-471.95,debit,Groceries
+TX100352,2025-10-08,Woolworths Food,-1470.96,debit,Groceries
+TX100353,2025-10-08,Steers,-569.84,debit,Eating Out
+TX100354,2025-10-09,Spar,-872.44,debit,Groceries
+TX100355,2025-10-10,Steers,-167.86,debit,Eating Out
+TX100356,2025-10-10,KFC,-456.98,debit,Eating Out
+TX100357,2025-10-11,Vodacom Airtime,-318.70,debit,Utilities
+TX100358,2025-10-14,Ocean Basket,-317.63,debit,Eating Out
+TX100359,2025-10-15,Engen Fuel,-97.47,debit,Transport
+TX100360,2025-10-15,Woolworths Food,-1202.05,debit,Groceries
+TX100361,2025-10-17,Shoprite,-1506.65,debit,Groceries
+TX100362,2025-10-17,Ster-Kinekor,-162.19,debit,Entertainment
+TX100363,2025-10-17,Steers,-565.18,debit,Eating Out
+TX100364,2025-10-18,Vodacom Airtime,-1348.72,debit,Utilities
+TX100365,2025-10-19,Netflix,-180.89,debit,Entertainment
+TX100366,2025-10-20,Vodacom Airtime,-269.63,debit,Utilities
+TX100367,2025-10-22,Spar,-1727.48,debit,Groceries
+TX100368,2025-10-22,Checkers,-630.69,debit,Groceries
+TX100369,2025-10-22,Steers,-580.87,debit,Eating Out
+TX100370,2025-10-23,Engen Fuel,-451.43,debit,Transport
+TX100371,2025-10-25,Salary - ACME Analytics,48500.00,credit,Income
+TX100372,2025-10-28,Gautrain,-712.70,debit,Transport
+TX100373,2025-10-28,Ster-Kinekor,-167.03,debit,Entertainment
+TX100374,2025-10-29,Bolt,-191.67,debit,Transport
+TX100375,2025-10-30,Johannesburg Water,-507.31,debit,Utilities
+TX100376,2025-11-01,Rent - Landlord,-9500.00,debit,Rent
+TX100377,2025-11-02,Gautrain,-242.96,debit,Transport
+TX100378,2025-11-03,Medical Aid Premium,-2197.52,debit,Health
+TX100379,2025-11-03,Ocean Basket,-584.97,debit,Eating Out
+TX100380,2025-11-04,Spar,-937.38,debit,Groceries
+TX100381,2025-11-04,Gautrain,-390.33,debit,Transport
+TX100382,2025-11-05,Woolworths Food,-1458.46,debit,Groceries
+TX100383,2025-11-05,Medical Aid Premium,-2189.03,debit,Health
+TX100384,2025-11-06,Shell Fuel,-270.55,debit,Transport
+TX100385,2025-11-07,KFC,-234.82,debit,Eating Out
+TX100386,2025-11-07,Checkers,-245.61,debit,Groceries
+TX100387,2025-11-08,Pick n Pay,-439.51,debit,Groceries
+TX100388,2025-11-08,Spar,-1656.92,debit,Groceries
+TX100389,2025-11-08,Spar,-1268.22,debit,Groceries
+TX100390,2025-11-11,Shell Fuel,-411.96,debit,Transport
+TX100391,2025-11-13,Medical Aid Premium,-531.72,debit,Health
+TX100392,2025-11-13,Nando's,-646.51,debit,Eating Out
+TX100393,2025-11-16,Uber,-682.49,debit,Transport
+TX100394,2025-11-16,Pick n Pay,-472.57,debit,Groceries
+TX100395,2025-11-17,Medical Aid Premium,-1441.58,debit,Health
+TX100396,2025-11-18,Edgars,-951.06,debit,Shopping
+TX100397,2025-11-18,MTN Data,-1080.70,debit,Utilities
+TX100398,2025-11-19,Checkers,-915.32,debit,Groceries
+TX100399,2025-11-21,Pick n Pay,-570.30,debit,Groceries
+TX100400,2025-11-21,Takealot,-1478.92,debit,Shopping
+TX100401,2025-11-21,Shoprite,-1547.01,debit,Groceries
+TX100402,2025-11-24,Mr Price,-2996.37,debit,Shopping
+TX100403,2025-11-24,Dis-Chem,-562.64,debit,Health
+TX100404,2025-11-25,Salary - ACME Analytics,48500.00,credit,Income
+TX100405,2025-11-25,Nando's,-508.38,debit,Eating Out
+TX100406,2025-11-27,Medical Aid Premium,-1198.21,debit,Health
+TX100407,2025-11-27,Ster-Kinekor,,debit,Entertainment
+TX100408,2025-11-27,Spar,-344.44,debit,Groceries
+TX100409,2025-11-28,KFC,-293.11,debit,Eating Out
+TX100410,2025-11-29,Johannesburg Water,-981.04,debit,Utilities
+TX100411,2025-11-29,Woolworths Food,-1462.13,debit,Groceries
+TX100412,2025-11-30,Nando's,-339.62,debit,Eating Out
+TX100413,2025-11-30,Spar,-830.42,debit,Groceries
+TX100414,2025-11-30,Dis-Chem,-682.19,debit,Health
+TX100415,2025-11-30,Engen Fuel,-882.78,debit,Transport
+TX100416,2025-12-01,Rent - Landlord,-9500.00,debit,Rent
+TX100417,2025-12-01,Netflix,-140.18,debit,Entertainment
+TX100418,2025-12-02,Shoprite,-1324.66,debit,Groceries
+TX100419,2025-12-02,Mugg & Bean,-352.41,debit,Eating Out
+TX100420,2025-12-03,Checkers,-804.12,debit,Groceries
+TX100421,2025-12-04,Vodacom Airtime,-434.15,debit,Utilities
+TX100422,2025-12-05,Ocean Basket,-519.77,debit,Eating Out
+TX100423,2025-12-05,Woolworths Food,-530.73,debit,Groceries
+TX100424,2025-12-06,Uber,-426.60,debit,Transport
+TX100425,2025-12-06,Nando's,-178.91,debit,Eating Out
+TX100426,2025-12-06,Spotify,-143.24,debit,Entertainment
+TX100427,2025-12-06,KFC,-143.21,debit,Eating Out
+TX100428,2025-12-07,Spar,-499.42,debit,Groceries
+TX100429,2025-12-07,Pick n Pay,-348.18,debit,Groceries
+TX100430,2025-12-08,Checkers,-1514.97,debit,Groceries
+TX100431,2025-12-09,Dis-Chem,-1433.55,debit,Health
+TX100432,2025-12-09,Vodacom Airtime,-681.06,debit,Utilities
+TX100433,2025-12-10,Shoprite,-1464.34,debit,Groceries
+TX100434,2025-12-13,Johannesburg Water,-1213.19,debit,Utilities
+TX100435,2025-12-15,Shoprite,-1286.69,debit,Groceries
+TX100436,2025-12-17,Ocean Basket,-426.90,debit,Eating Out
+TX100437,2025-12-18,Vodacom Airtime,-976.85,debit,Utilities
+TX100438,2025-12-18,Shoprite,N/A,debit,Groceries
+TX100439,2025-12-19,Spar,-877.59,debit,Groceries
+TX100440,2025-12-21,Engen Fuel,-572.96,debit,Transport
+TX100441,2025-12-21,Game,-1782.33,debit,Shopping
+TX100442,2025-12-21,Mugg & Bean,-495.13,debit,Eating Out
+TX100443,2025-12-23,Edgars,-1788.05,debit,Shopping
+TX100444,2025-12-24,Woolworths Food,-307.06,debit,Groceries
+TX100445,2025-12-24,Pick n Pay,-862.71,debit,Groceries
+TX100446,2025-12-25,Salary - ACME Analytics,48500.00,credit,Income
+TX100447,2025-12-25,Steers,-151.03,debit,Eating Out
+TX100448,2025-12-26,KFC,-252.48,debit,Eating Out
+TX100449,2025-12-27,Shoprite,N/A,debit,Groceries
+TX100450,2025-12-28,Shoprite,-563.21,debit,Groceries
+TX100451,2025-12-28,KFC,-646.18,debit,Eating Out
+TX100452,2025-12-28,Mr Price,-1900.49,debit,Shopping
+TX100453,2025-12-28,Dis-Chem,-2057.82,debit,Health
+TX100454,2025-12-30,Gautrain,-887.63,debit,Transport
+TX100455,2025-12-30,Game,-2818.76,debit,Shopping
