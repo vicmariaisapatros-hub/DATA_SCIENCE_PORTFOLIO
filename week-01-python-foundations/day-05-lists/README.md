@@ -1,4 +1,4 @@
- #Day 05: Python Lists
+ # Day 05: Python Lists
 
 <!-- ONE-LINE HOOK: Say in one sentence what this day was about and what you can now do. -->
 Day 5 of my Python journey was all about lists: how to make them, change them, slice them, and pull useful numbers out of them. I worked through every exercise in the challenge, and this page is my record of how it went.
